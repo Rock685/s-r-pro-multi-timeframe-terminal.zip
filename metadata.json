@@ -1,0 +1,6 @@
+{
+  "name": "S&R Pro Multi-Timeframe Terminal",
+  "description": "Synchronized 3-pane trading terminal (HTF, Bias, Confirmation/Entry) faithfully porting the Support & Resistance Pro Toolkit Pine Script engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

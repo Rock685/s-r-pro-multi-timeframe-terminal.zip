@@ -1,0 +1,49 @@
+# Support & Resistance Pro Toolkit - Configuration
+# Mirrors all Pine Script inputs and multi-timeframe synchronization defaults.
+
+market:
+  symbol: "BTC/USDT"
+  dataSource: "mock" # mock | ccxt | yfinance
+  baseLtfTimeframe: "5m"
+  biasMultiplier: 8 # Bias TF = 8 * LTF (40m)
+  htfMultiplier: 8  # HTF = 8 * Bias (320m)
+  barsPerPane: 260
+
+detection:
+  method: "Donchian" # Pivots | Donchian | CSID | ZigZag
+  sensitivity: 10.0  # Lookback for Pivots/Donchian/CSID, Deviation % for ZigZag
+
+sizing:
+  displayStyle: "Zones" # Levels | Zones
+  atrPeriod: 200
+  atrMult: 0.5
+  securityMult: 0.0
+
+filtering:
+  overlapMode: "Hide Overlapping (Oldest Precedence)" # None | Merge Overlapping | Hide Overlapping (Oldest Precedence) | Hide Overlapping (Youngest Precedence)
+  maxLevels: 5
+  showBrokenSR: true
+  extendUnmitigated: true
+
+minimumRequirements:
+  minEntries: 0
+  minStrength: 0
+  minSweeps: 0
+  minVolume: 0.0
+  minDuration: 0
+
+visuals:
+  supColor: "#089981"
+  resColor: "#f23645"
+  noneColor: "#00000000"
+  dataColor: "#DBDBDB"
+  headersColor: "#808080"
+  backgroundColor: "#161616"
+  bordersColor: "#2E2E2E"
+  sweepHighlight: true
+  breakHighlight: true
+
+dashboard:
+  enabled: true
+  position: "Top Right" # Top Right | Bottom Right | Bottom Left
+  size: "Small"         # Tiny | Small | Normal | Large | Huge
